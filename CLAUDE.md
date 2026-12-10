@@ -51,3 +51,6 @@ GGuidotz/nod e GGuidotz/whats-going-on.
   pannello (tasti inviati sul socket del puntatore). Non promettere preset immagine senza averli provati su una TV.
 - Icona: `Resources/Icon/Tivu.icon` (strati da `python3 -I tools/render-icon.py --layers …`), compilata da actool in
   build.sh e controllata da `tools/icon-check`; `AppIcon-1024.png` è il ripiego classico.
+- Claude Code (`.claude/`, spiegato in `.claude/README.md`, uguale in tutte le app): guardia privacy prima di ogni
+  modifica e commit, controlli Swift dopo ogni modifica e a fine lavoro, subagent `revisore-swift` da usare prima di
+  consegnare, `/prepara-rilascio`, documentazione Apple via MCP (`sosumi`). Se un hook blocca, correggi; non aggirarlo.
